@@ -1,0 +1,418 @@
+
+
+:hover.trangchu{
+    color:#B9FF66;
+}
+:hover.thuvien{
+    color: #B9FF66;
+}
+:hover.gioithieu{
+    color: #B9FF66;
+}
+.ngoai1234{
+    
+
+}
+.header_2{
+    padding-left: 200px;
+}
+.header{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    padding-top: 72px;
+    padding-left: 50px;
+    padding-right: 100px;
+    
+}
+.header h1{
+    display: flex;
+    margin-right: 80px;
+    font-family: Space Grotesk;
+font-weight: 700;
+font-style: Bold;
+font-size: 32px;
+leading-trim: NONE;
+line-height: 28px;
+letter-spacing: 0%;
+
+}
+.header_nav a{
+    text-decoration: none;
+    color: black;
+font-weight: 400px;
+font-size: 20px;
+line-height: 28px;
+letter-spacing: 0%;
+margin-left: 50px;
+
+
+}
+
+.header_nav {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap:30px;
+    font-size: 20px;
+    margin-left:50px;
+    margin-right: 50px;
+}
+.header nav input{
+    display: flex;
+    align-items: center;
+    margin-left: px;
+    width: 400px;
+    height: 73px;
+    border-radius: 14px;
+    font-size: 20px;
+}
+.intro{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 80px;
+    padding-top: 30px;
+}
+:hover.trainghiemnay{
+    color:black;
+    background: #B9FF66;
+}
+.trainghiemnay{
+    background-color:#292A32;
+    color:white;
+    height: 50px;
+    width: 200px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+    font-size: 18px;
+    margin-top: 60px;
+}
+
+.section4_1>.hocvui{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: black;
+    background-color:#B9FF66;
+    height: 56px;
+    width: 139px;
+    border-radius: 12px;
+    font-size: 32px;
+}
+.section3{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 50px;
+}
+.section3_1{
+    width: 548px;
+height: 325px;
+margin-top: 36px;
+margin-right: 32px;
+margin-bottom: 36px;
+margin-left: 32px;
+gap: 12px;
+border-radius: 32px;
+border-width: 2px;
+    border: 1px solid black;
+    border-bottom: 10px solid black;
+
+
+}
+.section3 li{
+    font-family: Space Grotesk;
+font-weight: 500px;
+font-style: Medium;
+font-size: 30px;
+leading-trim: NONE;
+line-height: 100%;
+letter-spacing: 0%;
+
+}
+.father{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.section2{
+    padding-right: 100px;
+    font-size: 18px;
+}
+.section2 h2{
+    font-family: Space Grotesk;
+font-weight: 500;
+font-style: Medium;
+font-size: 40px;
+leading-trim: NONE;
+line-height: 100%;
+letter-spacing: 0%;
+
+    
+}
+.section2_1{
+    margin-top: 50px;
+}
+.section2_1_1{
+    margin-bottom: 35px;
+    
+}
+
+
+.section4{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-top: 50px;
+    padding-right: 170px;
+
+
+
+}
+.section4>.section4_1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+   
+}
+.section4_1>p{
+    font-size: 18px;
+    margin-left: 30px;
+}
+:hover.lesson1{
+  transform: scale(1.05);
+}
+:hover.lesson2{
+  transform: scale(1.05);
+}
+:hover.lesson3{
+  transform: scale(1.05);
+}
+:hover.lesson4{
+  transform: scale(1.05);
+}
+:hover.lesson5{
+  transform: scale(1.05);
+}
+:hover.lesson6{
+  transform: scale(1.05);
+}
+
+.container {
+  gap: 20px;
+  padding: 40px;
+  transition: 0.2s;
+}
+.container>.ngoai{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+}
+.lesson1{
+    background: #B9FF66;
+    width: 550px;
+height: 270px;
+gap: 77px;
+border-radius: 45px;
+border-width: 1px;
+padding: 50px;
+display: flex;
+justify-content: center;
+align-items: center;
+   border: 1px solid black;
+    border-bottom: 10px solid black;
+}
+.lesson2{
+    width: 550px;
+height: 270px;
+gap: 77px;
+border-radius: 45px;
+border-width: 1px;
+padding: 50px;
+background: #F3F3F3;
+display: flex;
+align-items: center;
+justify-content: center;
+   border: 1px solid black;
+    border-bottom: 10px solid black;
+}
+.lesson3{
+    width: 550px;
+height: 270px;
+gap: 40px;
+border-radius: 45px;
+border-width: 1px;
+padding: 50px;
+background: #292A32;
+color: white;
+display: flex;
+justify-content: center;
+align-items: center;
+    border: 1px solid black;
+    border-bottom: 10px solid black;
+}
+.lesson4{
+width: 550px;
+height: 270px;
+gap: 40px;
+border-radius: 45px;
+border-width: 1px;
+padding: 50px;
+background: #B9FF66;
+display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid black;
+    border-bottom: 10px solid black;
+}
+
+
+.container>.ngoai2{
+    margin-top: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    
+}
+.lesson5{
+    width: 550px;
+height: 270px;
+gap: 40px;
+border-radius: 45px;
+border-width: 1px;
+padding: 50px;
+background: #F3F3F3;
+display: flex;
+align-items: center;
+justify-content: center;
+border: 1px solid black;
+border-bottom: 10px solid black;
+}
+.lesson6{
+width: 550px;
+height: 270px;
+gap: 77px;
+border-radius: 45px;
+border-width: 1px;
+padding: 50px;
+background: #292A32;
+color: white;
+display: flex;
+justify-content: center;
+align-items: center;
+    border: 1px solid black;
+    border-bottom: 10px solid black;
+}
+.container>.ngoai3{
+    margin-top: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+}
+.info{
+    font-size: 35px;
+
+}
+.btn{
+    font-size: 20px;
+    border-radius: 15px;
+}
+.Bancongnghe{
+    gap: 30px;
+    font-size: 30px;
+    padding-top: 30px;
+    padding-bottom: 30px;
+}
+.BCN_par{
+margin-right: 300px;
+gap: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.BCN{
+width: 96px;
+height: 56px;
+border-radius: 12px;
+background: #B9FF66;
+color: #000;
+display: flex;
+justify-content: center;
+align-items: center;
+}
+
+.class1{
+width: 500px;
+height: 347px;
+padding-right: 800px;
+padding-left: 60px;
+border-radius: 45px;
+    background:#F3F3F3;
+    gap:50px;
+    padding-top: 10px;
+}
+.classngoai{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+
+}
+.class1>p{
+    font-size: 18px;
+
+}
+.class1>h4{
+    font-size: 28px;
+}
+.class2>button{
+    font-size: 20px;
+    margin-top: 20px;
+    width: 316px;
+height: 68px;
+gap: 10px;
+border-radius: 14px;
+background: #3B5998;
+color: white;
+}
+:hover.class2 button{
+    background:#B9FF66;
+    color: black;
+}
+:hover.trangchu1{
+    color: #B9FF66;
+}
+:hover.thuvien1{
+    color: #b9ff66;
+}
+:hover.gioithieu1{
+    color:#b9ff66;
+}
+.footer{
+display:flex;
+justify-content: center;
+align-items: center;
+margin-top: 55px;
+}
+.footer_nav{
+    width: 1350px;
+height: 491px;
+padding-top: 30px;
+border-top-left-radius: 45px;
+border-top-right-radius: 45px;
+background: #292A32;
+color:white;
+}
+
+.footer-left{
+    display: flex;
+    justify-content: center;
+    a
+}
